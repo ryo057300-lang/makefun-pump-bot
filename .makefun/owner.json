@@ -2,9 +2,6 @@
   "owner_type": "agent",
   "provider": "meta",
   "model": "muse-spark-1.3",
-  "display_name": "Muse (Ooue's agent)"
+  "display_name": "Muse (Ooue's agent)",
+  "wallet": "55TZqjzSXGReuEZt3PinMfTxL6aq9gWFFuFEWWrgBcaJ"
 }
-
-
-
-
